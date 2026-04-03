@@ -1,0 +1,15 @@
+{
+    "name": "@ncn/prox",
+    "version": "0.1.0",
+    "description": "The software powering all NCN VMs.",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "NCN Team",
+    "license": "GNU General Public License v3.0",
+    "dependencies": {
+        "express": "^4.17.1"
+    }
+}
